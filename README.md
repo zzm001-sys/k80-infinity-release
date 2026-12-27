@@ -1,5 +1,8 @@
 # k80-infinity-release
 
+**简体中文** · [English](README.en.md)
+
+
 Redmi K80 (zorn) 自编 Infinity-X 17 的**成品发布仓库**（只放 release 资产，源码/构建配方见
 [k80-infinity-build](https://github.com/zzm001-sys/k80-infinity-build)）。
 
