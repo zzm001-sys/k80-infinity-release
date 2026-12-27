@@ -2,16 +2,20 @@
 
 [简体中文](README.md) · **English**
 
+> [!WARNING]
+> **Do not flash the Infinity-X 4.3 ROM ZIP from `k80-20261224` (2026-12-27 notice).**
+> `zorn-4.3-23.12.2026.zip` contains a corrupt XZ stream in `product` (operation 437, global 2050). Decompression fails even when the published SHA-256 matches. Do not retry this ZIP or wipe data to fix this error. Wait for a verified replacement.
+
 [All releases](https://github.com/zzm001-sys/k80-infinity-release/releases) · [English build guide and credits](https://github.com/zzm001-sys/k80-infinity-build/blob/main/README.en.md)
 
 This repository hosts the builds I publish for the Redmi K80. The source changes and build instructions live in [k80-infinity-build](https://github.com/zzm001-sys/k80-infinity-build).
 
 ## Downloads
 
-- [Infinity-X 4.3](https://github.com/zzm001-sys/k80-infinity-release/releases/tag/k80-20261224) includes the full ROM and a boot image with BakaSU and SUSFS.
+- **Infinity-X 4.3 ROM ZIP — do not flash.** See the warning above.
 - [Infinity-X 4.2](https://github.com/zzm001-sys/k80-infinity-release/releases/tag/k80-20261214) also includes a rollback boot image and my Shizuku APK.
 
-For the full ROM, download both `part-00` and `part-01` from the **same release**. Follow that release's instructions to merge the files and verify the checksum before flashing.
+For the 4.2 ROM, download both `part-00` and `part-01` from the **same release**. Follow that release's instructions to merge the files and verify the checksum before flashing.
 
 ## Before flashing
 
